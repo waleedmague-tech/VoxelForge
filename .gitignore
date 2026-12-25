@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+
+# generated / large
+out/
+out_*/
+render/
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.wav
+*.mp3
+*.mp4
+*.pcm
+*.rbxl
+*.rbxlx
+*.rbxm
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
